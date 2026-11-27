@@ -430,6 +430,7 @@ These parsers are available on request.
 
 ### DECENTLAB DL-PR26 Pressure Sensor
 
+* 2026-11-04: Added tank calculation
 * 2020-03-31: Allowing all device_ids now
 * 2019-01-07: Initial implementation for 359=KELLER_I2C_PRESSURE_SENSOR
 
