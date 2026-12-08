@@ -868,6 +868,11 @@ These parsers are available on request.
 * 2019-09-19: Ignoring invalid payloads. Handling missing GPS fix.
 * 2019-09-06: Added parsing catchall for unknown payloads.
 
+### Gossen Metrawatt ENERGYMID U2X8X W8 LPWAN
+
+* 2026-12-08: Added optional conversion of energy values to kWh via config to_kwh
+* 2026-12-04: Initial implementation according to "em2281-em2389-lpwan-sb_de.pdf"
+
 ### Gupsy temperature and humidity sensor
 
 * 2019-09-06: Added parsing catchall for unknown payloads.
